@@ -22,11 +22,11 @@ OTH.h
 CMakeLists.txt
 
 Perform the followings in C:\vcpkg\buildtrees\gdal\src\v3.12.1\ogr\ogrsf_frmts\
-i.	Add the following line in ogrsf_frmts.h line 789:
+i. Add the following line in ogrsf_frmts.h line 789:
     void CPL_DLL RegisterOGROTHGold();
-ii.	Add the following line in CMakeLists.txt line 152:
+ii. Add the following line in CMakeLists.txt line 152:
    ogr_dependent_driver(othgold "OTHGOLD" "OGR_ENABLE_DRIVER_OTHGOLD")
-iii.	Add the following lines to generic\ogrregisterall.cpp line 248:
+iii. Add the following lines to generic\ogrregisterall.cpp line 248:
    #ifdef OTHGOLD_ENABLED
        RegisterOGROTHGold();
    #endif
